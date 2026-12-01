@@ -39,12 +39,11 @@
 
 ---
 
-### 📊 GitHub Activity
+### 🎯 Current Focus
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shamshodtechno&show_icons=true&theme=tokyonight&hide_border=true" alt="Shamshod's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shamshodtechno&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
+- **Frontend:** Building responsive, interactive UIs with React & modern JavaScript
+- **Backend:** Developing clean APIs and automation scripts with Python
+- **Workflow:** Mastering Git branching, Linux environments, and clean code practices
 
 ---
 
